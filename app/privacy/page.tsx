@@ -1,0 +1,1 @@
+export default function PrivacyPage() { return <main className="content-page"><a className="back" href="/">← ACOMUnity</a><p className="eyebrow">Privacy</p><h1>Data minimization.</h1><p className="intro">This prototype website does not collect wallet identities by default. Public code and published records should contain only information approved for disclosure.</p></main>; }

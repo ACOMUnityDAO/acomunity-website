@@ -1,8 +1,6 @@
 # ACOMUnity Website
 
-Official open-source web interface for the ACOMUnity Master DAO of DAOs.
-
-> **Experimental:** the first implementation is a Next.js information and prototype interface. It does not create DAO authority, custody, treasury, or voting rights.
+Open-source Next.js website for ACOMUnity, a DAO of sovereign DAOs.
 
 ## Development
 
@@ -13,15 +11,20 @@ npm run dev
 
 Open `http://localhost:3000`.
 
-## Status
-
-- [ ] Public landing page
-- [ ] Governance overview
-- [ ] Member DAO directory
-- [ ] Sepolia governance prototype
-- [ ] Independent review
-- [ ] Production ratification
-
 ## Safety
 
-Do not connect private keys or real assets to experimental software. Mainnet deployment and production authority require explicit participant ratification, threat modeling, and independent review.
+This site is an educational and governance-experiment interface. It does not itself confer membership, ratification, voting authority, custody, or treasury control.
+
+## Pages
+
+- `/` — overview
+- `/constitution` — draft constitutional commitments
+- `/governance` — process and participation
+- `/members` — member DAO information
+- `/prototype` — Sepolia experiment status
+- `/privacy` — data handling
+- `/accessibility` — accessibility commitment
+
+## Experimental contract
+
+Contract source and tests remain in `ACOMUnityDAO/MetaDAO` on `experiment/non-custodial-governance-prototype`. The website is not to deploy or imply production deployment without explicit participant ratification.
